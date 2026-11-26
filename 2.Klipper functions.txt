@@ -60,6 +60,10 @@ SET_FAN_SPEED FAN=fan SPEED=0
 BED LEVELING / PROBING
 ==================================================
 
+Z_ENDSTOP_CALIBRATE
+
+BED_SCREWS_ADJUST
+
 QUAD_GANTRY_LEVEL
 Z_TILT_ADJUST
 
